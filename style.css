@@ -1,0 +1,39 @@
+.card {
+  width: 220px;
+  padding: 15px;
+  margin: 10px;
+  background: hsl(323, 96%, 44%);
+  border-radius: 10px;
+}
+button {
+  padding: 5px 10px;
+  margin-top: 10px;
+}
+
+#container {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.hero-card {
+  width: 220px;
+  padding: 15px;
+  margin: 10px;
+  background: hsl(128, 91%, 48%);
+  border-radius: 10px;
+}
+
+.like-btn {
+  padding: 5px 10px;
+  margin-top: 10px;
+  background-color: hsl(253, 96%, 44%);
+  border: none;
+  border-radius: 5px;
+  color: white;
+  cursor: pointer;
+}
+
+.like-count {
+  margin-left: 10px;
+  font-weight: bold;
+}
